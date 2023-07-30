@@ -11,6 +11,8 @@ Professor Arnold says ~~yes~~, and Andrea says no
 
 ##### Reprise des calculs spécifiques dans le cas $\beta=1$
 
+On commence par regarder les trois frontières $\psi_{HH}$, $\psi_{LH}$ et $\psi_{HH}$.
+
 
 $\psi_{HH}$
 
@@ -42,4 +44,10 @@ U(I,R,C,L) < U(I,R,D,L)\\
 \end{array}
 $$
 
+On a donc une typologie différente en fonction du paramètre $\gamma^E$
+
+$\gamma^E<\pi_LG(\alpha-1)$ | $\gamma^E$ in between | $\gamma^E>\pi_HG(\alpha-1)$
+--- | --- | --- 
+$U(DL)<U(CL)$ | $U(DL)>U(CL)$ | $U(DL)>U(CL)$ 
+$U(DH)>U(CH)$ | $U(DH)>U(CH)$ | $U(DH)<U(CH)$ 
 
