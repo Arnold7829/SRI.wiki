@@ -9,6 +9,37 @@ We start with [JP file 's](https://github.com/Arnold7829/SRI/files/12206702/gree
 Professor Arnold says ~~yes~~, and Andrea says no
 
 
+##### Reprise des calculs spécifiques dans le cas $\beta=1$
 
+
+$\psi_{HH}$
+
+$$
+\begin{array}{l}
+U(I,R,C,H) < U (I,R,D,H)\\
+\Leftrightarrow\pi_H (G(I+A) - R) <   \pi_H (\alpha G (I + A) - R) - \gamma^E (I + A)\\
+\Leftrightarrow (\pi_H G (\alpha -1  ) - \gamma^E)(I + A) > 0
+\end{array}
+$$
+
+$\psi_{LH}$
+
+$$
+\begin{array}{l}
+U(I,R,C,L) < U(I,R,D,H)\\
+\Leftrightarrow \pi_L (G (I + A) - R) + B(I + A) <  \pi_H (\alpha G (I + A) - R) - \gamma^E (I + A)\\
+\Leftrightarrow (\frac{\alpha \pi_H - \pi_L}{\pi_H-\pi_L}G - \frac{B + \gamma^E}{\Delta\pi})(I + A) >  R
+\end{array}
+$$
+
+$\psi_{LL}$
+
+$$
+\begin{array}{l}
+U(I,R,C,L) < U(I,R,D,L)\\
+\Leftrightarrow \pi_L (G (I + A) - R) + B(I + A) <  \pi_L (\alpha G (I + A) - R) + B(I+A)- \gamma^E (I + A)\\
+\Leftrightarrow (\pi_L(\alpha-1)G - \gamma^E) (I + A) > 0
+\end{array}
+$$
 
 
