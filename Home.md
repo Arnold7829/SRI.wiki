@@ -59,13 +59,13 @@ $$ U(C_H)< U(D_H)\le u(C_L) < U(D_L)$$
 
 the first and third inequality coming from the technology contigencies, and the second one being part of the definition of $\Psi_D$. Then, that implies that $ U(D_H)< U(C_L)$.
 
-Those two remarks implies consequently that :  
-
+>Those two remarks implies consequently that :  
 1. $\Psi_{LH}$ is in between $\Psi_C$ 
 2. That below $\Psi_{LH}$ Dirty and High effort is chosen
 3. That above $\Psi_{LH}$ Clean and Low effort is chosen
+>
 
-
+<!--
 
 ##### Does SR investor can finance dirty projects, for instance when they assign to the entrepreneur their reservation utility ?
 
@@ -74,7 +74,7 @@ Those two remarks implies consequently that :
 
 On commence par regarder les trois frontières $\psi_{HH}$, $\psi_{LH}$ et $\psi_{HH}$.
 
-<!--
+
 $\psi_{HH}$
 
 $$
