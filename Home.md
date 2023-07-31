@@ -1,4 +1,4 @@
-# Brief summary : 
+# Brief summary :
 
 *We analyze below the Pareto optimal allocations starting with the framework of OO apart the techonology observability.*
 
@@ -59,11 +59,50 @@ $$ U(C_H)< U(D_H)\le u(C_L) < U(D_L)$$
 
 the first and third inequality coming from the technology contigencies, and the second one being part of the definition of $\Psi_D$. Then, that implies that $ U(D_H)< U(C_L)$.
 
->Those two remarks implies consequently that :  
-1. $\Psi_{LH}$ is in between $\Psi_C$ 
-2. That below $\Psi_{LH}$ Dirty and High effort is chosen
-3. That above $\Psi_{LH}$ Clean and Low effort is chosen
->
+>Those two remarks implies consequently that :
+>  
+1. $\Psi_{LH}$ is in between $\Psi_C$ and $\Psi_D$, 
+2. That below $\Psi_{LH}$ Dirty and High effort is chosen,
+3. That above $\Psi_{LH}$ Clean and Low effort is chosen.
+
+The picture is then similar to the HT model, except that the relevant frontier is $\Psi_{LH}$, that below that frontier DH is chosen while above that frontier CL is chosen.
+
+### Toward a complete representation of the Model in that intermediary case.
+
+We first compute the total surplus of the economy depending on the choice DH or CL
+
+1. When D and H are chosen
+
+Who | utility (or profit)
+--- | ---
+Entrepreneur | $U=\pi_H(\alpha G(I+A) -R)-\gamma^E(I+A)-A$
+Financial I | $V^{FI}=\pi_HR-I$
+SRI | $V^{SR}= -\gamma^{SR}(I+A)$
+Total surplus | $T^{DH}=(\pi_H\alpha G -2)(I+A)$
+
+2. When C and C are chosen
+
+Who | utility (or profit)
+--- | ---
+Entrepreneur | $U=\pi_L( G(I+A) -R)+B(I+A)-A$
+Financial I | $V^{FI}=\pi_L R-I$
+SRI | $V^{SR}= 0$
+Total surplus | $T^{CL}=(\pi_H\alpha G -2)(I+A)$
+
+3. Comparison
+
+Let remember that $G\Delta\pi\ge B$. Then
+
+It turns out that $\dfrac{T^{DH}-T^{CL}}{I+A}\ge \pi_HG(\alpha-1)-1= (\pi_HG(\alpha-1)-\gamma^E)-\gamma^{SR}$, the first term being positive, and the second one negative. 
+
+_SO basically, it could be the case that the total surplus is greater by doing dirty than by doing clean (when $\gamma^SR$ relatively low) or the contrary  (when $\gamma^SR$ relatively high)_
+
+
+
+
+
+
+ 
 
 <!--
 
