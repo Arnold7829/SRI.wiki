@@ -95,7 +95,7 @@ Let remember that $G\Delta\pi\ge B$. Then
 
 It turns out that $\dfrac{T^{DH}-T^{CL}}{I+A}\ge \pi_HG(\alpha-1)-1= (\pi_HG(\alpha-1)-\gamma^E)-\gamma^{SR}$, the first term being positive, and the second one negative. 
 
-_SO basically, it could be the case that the total surplus is greater by doing dirty than by doing clean (when $\gamma^SR$ relatively low) or the contrary  (when $\gamma^SR$ relatively high)_
+_**SO basically, it could be the case that the total surplus is greater by doing dirty than by doing clean (when $\gamma^SR$ relatively low) or the contrary  (when $\gamma^SR$ relatively high)**_
 
 
 
