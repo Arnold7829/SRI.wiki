@@ -1,10 +1,10 @@
 # Brief summary : 
 
-we analyze below the Pareto optimal allocations starting with the framework of OO apart the techonology observability.
+*We analyze below the Pareto optimal allocations starting with the framework of OO apart the techonology observability.*
 
 We start with [JP file 's](https://github.com/Arnold7829/SRI/files/12206702/green-parametersJP-18-06.pdf) notations, in the case $\beta=1$.  We take as granted
 
-- the case $\beta=1$
+- the value of the parameter $\beta=1$
 - the frontier $\Psi^D$ above the frontier $\Psi^C$ 
 - $\gamma^E+\gamma^{SR}=1$
 
@@ -12,7 +12,7 @@ We start with [JP file 's](https://github.com/Arnold7829/SRI/files/12206702/gree
 
 We show below that in any case, the $(I,R)$ space is divided in two areas. We notice first that  $\psi_{HH}$ and  $\psi_{LL}$ does not exist, from which the statements of the division in two areas follows.
 
-### The choice of the technology depends only of the  level of effort ($e\in\{H,L\}$
+### The choice of the technology depends only of the  level of effort ($e\in\{H,L\}$ : the *technology contingency*
 
 Characterization of $\psi_{HH}$
 
@@ -43,6 +43,29 @@ $\gamma^E<\pi_LG(\alpha-1)$ | $\gamma^E$ in between | $\gamma^E>\pi_HG(\alpha-1)
 $U(DL)>U(CL)$ | $U(DL) < U(CL)$ | $U(DL) < U(CL)$ 
 $U(DH)>U(CH)$ | $U(DH)>U(CH)$ |  $U(DH) < U(CH)$ 
 
+### The entrepreneur preferences whenever $\gamma^E\in ]\pi_LG(\alpha-1), \pi_HG(\alpha-1)[$
+
+We show that the frontier $\Psi_{LH}$ defined by $U(I,R,C,L) = U(I,R,D,L)$ is relevant for the model : below the entrepreneur chooses dirty and high effort, above, the entrepreneur chooses clean and low effort.
+
+- We first show that the space $\{U(C_L) \le U(D_H)\}$ contains the $(I,R)$ space below $\Psi_C$. Indeed, when you considering $(I,R)$ below $\Psi_C$, then, it is always true that
+
+$$ U(D_L)< U(C_L)\le u(C_H) < U(D_H)$$
+
+the first and third inequality coming from the technology contigencies, and the second one being part of the definition of $\Psi_C$. Then, that implies that $ U(C_L)< U(D_H)$.
+
+- Moreover show that the space $\{U(C_L) \ge U(D_H)\}$ contains the $(I,R)$ space above $\Psi_D$. Indeed, when you considering $(I,R)$ above $\Psi_D$, then, it is always true that
+
+$$ U(C_H)< U(D_H)\le u(C_L) < U(D_L)$$
+
+the first and third inequality coming from the technology contigencies, and the second one being part of the definition of $\Psi_D$. Then, that implies that $ U(D_H)< U(C_L)$.
+
+Those two remarks implies consequently that :  
+
+1. $\Psi_{LH}$ is in between $\Psi_C$ 
+2. That below $\Psi_{LH}$ Dirty and High effort is chosen
+3. That above $\Psi_{LH}$ Clean and Low effort is chosen
+
+
 
 ##### Does SR investor can finance dirty projects, for instance when they assign to the entrepreneur their reservation utility ?
 
@@ -51,7 +74,7 @@ $U(DH)>U(CH)$ | $U(DH)>U(CH)$ |  $U(DH) < U(CH)$
 
 On commence par regarder les trois frontières $\psi_{HH}$, $\psi_{LH}$ et $\psi_{HH}$.
 
-
+<!--
 $\psi_{HH}$
 
 $$
