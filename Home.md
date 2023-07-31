@@ -36,7 +36,7 @@ U(I,R,C,L) < U(I,R,D,L)\\
 \end{array}
 $$
 
-On a donc une typologie différente en fonction du paramètre $\gamma^E$
+On a donc une typologie différente en fonction du paramètre $\gamma^E$. When $\gamma^E$ is small, the dirty technology is chosen, when $\gamma^E$ is large, only the clean technology is chosen ; in between, the clean technology is chosen with the low effort and the dirty technology is chosen with the high effort. More formally : 
 
 $\gamma^E<\pi_LG(\alpha-1)$ | $\gamma^E$ in between | $\gamma^E>\pi_HG(\alpha-1)$
 --- | --- | --- 
