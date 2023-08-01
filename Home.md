@@ -109,11 +109,13 @@ We now evaluate whether this allocation turns out to be optimal.
 
 Observe first that the subsidy that SR investors are willing to pay is $\gamma^{SR}(I^\*+A)$. To guarantee the optimality of $(I^\*, R^\*)$ it should be that 
 
-$$(1/pi_L-1/pi_H)(I^{\*}+A - A) < \gamma^{SR}(I^{\*} + A)$$
+$$(1/\pi_L-1/\pi_H)(I^{\*}+A - A) < \gamma^{SR}(I^{\*} + A)$$
 
+A sufficient condition for the above inequality to hold is
 
+$$(1/\pi_L-1/\pi_H) < \gamma^{SR}$$,
 
-
+which is satisfied if $\Delta\pi$ is sufficiently close to zero.
 
  
 
