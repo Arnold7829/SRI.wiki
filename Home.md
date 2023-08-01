@@ -98,6 +98,23 @@ It turns out that $\dfrac{T^{DH}-T^{CL}}{I+A}\ge \pi_HG(\alpha-1)-1= (\pi_HG(\al
 _**SO basically, it could be the case that the total surplus is greater by doing dirty than by doing clean (when $\gamma^SR$ relatively low) or the contrary  (when $\gamma^SR$ relatively high)**_
 
 
+We start looking at Pareto-optimal allocations. In particular, we focus on efficient allocations such that:
+
+\begin{enumerate}
+\item $(C,L)$ is chosen
+\item U is maximal and financial investors earn a profit of zero
+\end{enumerate}
+
+Let $(I^*, R^*) \in \Psi_{LH}$ be the investment-repayment pair such that $R^* = \dfrac{I^*}{\pi_H}$.
+We now evaluate whether this allocation turns out to be optimal.
+
+Observe first that the subsidy that SR investors are willing to pay is $\gamma^{SR}(I^*+A)$. To guarantee the optimality of $(I^*, R^*)$ it should be that 
+
+$$(1/pi_L-1/pi_H)(I^{*}+A - A) < \gamma^{SR}(I^{*} + A)$$
+
+
+
+
 
 
 
@@ -150,4 +167,7 @@ $\gamma^E<\pi_LG(\alpha-1)$ | $\gamma^E$ in between | $\gamma^E>\pi_HG(\alpha-1)
 --- | --- | --- 
 $U(DL)>U(CL)$ | $U(DL) < U(CL)$ | $U(DL) < U(CL)$ 
 $U(DH)>U(CH)$ | $U(DH)>U(CH)$ |  $U(DH) < U(CH)$ 
+
+
+
 
