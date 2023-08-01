@@ -100,20 +100,16 @@ _**SO basically, it could be the case that the total surplus is greater by doing
 
 We start looking at Pareto-optimal allocations. In particular, we focus on efficient allocations such that:
 
-\begin{enumerate}
-\item $(C,L)$ is chosen
-\item U is maximal and financial investors earn a profit of zero
-\end{enumerate}
+1. $(C,L)$ is chosen
+1. U is maximal and financial investors earn a profit of zero
 
-Let $(I^*, R^*) \in \Psi_{LH}$ be the investment-repayment pair such that $R^* = \dfrac{I^*}{\pi_H}$.
+
+Let $(I^\*, R^\*)\in\Psi_{LH}$ be the investment-repayment pair such that $R^\* = \dfrac{I^\*}{\pi_H}$.
 We now evaluate whether this allocation turns out to be optimal.
 
-Observe first that the subsidy that SR investors are willing to pay is $\gamma^{SR}(I^*+A)$. To guarantee the optimality of $(I^*, R^*)$ it should be that 
+Observe first that the subsidy that SR investors are willing to pay is $\gamma^{SR}(I^\*+A)$. To guarantee the optimality of $(I^\*, R^\*)$ it should be that 
 
-$$(1/pi_L-1/pi_H)(I^{*}+A - A) < \gamma^{SR}(I^{*} + A)$$
-
-
-
+$$(1/pi_L-1/pi_H)(I^{\*}+A - A) < \gamma^{SR}(I^{\*} + A)$$
 
 
 
