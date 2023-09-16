@@ -132,7 +132,10 @@ $$(1/\pi_L-1/\pi_H) < \gamma^{SR}$$,
 
 which is satisfied if $\Delta\pi$ is sufficiently close to zero.
 
- 
+Notre question : quel est l'optimum dans ce cas là ?
+
+
+Prenons un contrat sur $Ψ_{LH}$, on veut faire faire $L$ plutôt que dirty, et donc, du point du SR, il y a une externalité de $-\gamma^{SR}(I^*+A)$ auquel il échappe. Et donc, il est prêt à subventionner les pertes de l'investeur financier à hauteur de cette externalité. 
 
 <!--
 
