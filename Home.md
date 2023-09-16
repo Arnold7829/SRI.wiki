@@ -43,6 +43,11 @@ $\gamma^E<\pi_LG(\alpha-1)$ | $\gamma^E$ in between | $\gamma^E>\pi_HG(\alpha-1)
 $U(DL)>U(CL)$ | $U(DL) < U(CL)$ | $U(DL) < U(CL)$ 
 $U(DH)>U(CH)$ | $U(DH)>U(CH)$ |  $U(DH) < U(CH)$ 
 
+Dans le cas de non observabilité de Clean et Dirty, il apparaît que le paramètre $\gamma^E$ est déjà un paramètre essentiel, et que lorsque ce paramètre est petit, il n'y a pas vraiment d'analyse à réaliser, puisque soit le paramètre est grand, et tout le monde s'accorde à choisir CLEAN, soit le paramètre est petit, et tout le monde choisirait naturellement DIRTY.
+
+On peut même rajouter que dans ce cas, lorsque $\gamma^E$ est petit, aucun mécanisme de type OEHMKE ne peut fonctionner ? 
+
+
 ### The entrepreneur preferences whenever $\gamma^E\in ]\pi_LG(\alpha-1), \pi_HG(\alpha-1)[$
 
 We show that the frontier $\Psi_{LH}$ defined by $U(I,R,C,L) = U(I,R,D,H)$ is relevant for the model : below the entrepreneur chooses dirty and high effort, above, the entrepreneur chooses clean and low effort.
