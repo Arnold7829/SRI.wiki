@@ -45,7 +45,11 @@ $U(DH)>U(CH)$ | $U(DH)>U(CH)$ |  $U(DH) < U(CH)$
 
 Dans le cas de non observabilité de Clean et Dirty, il apparaît que le paramètre $\gamma^E$ est déjà un paramètre essentiel, et que lorsque ce paramètre est petit, il n'y a pas vraiment d'analyse à réaliser, puisque soit le paramètre est grand, et tout le monde s'accorde à choisir CLEAN, soit le paramètre est petit, et tout le monde choisirait naturellement DIRTY.
 
-On peut même rajouter que dans ce cas, lorsque $\gamma^E$ est petit, aucun mécanisme de type OEHMKE ne peut fonctionner dans le cas d'alea moral.
+On peut même rajouter que dans ce cas, lorsque $\gamma^E$ est petit, aucun mécanisme de type OEHMKE ne peut fonctionner dans le cas d'alea moral. Ceci veut dire deux choses : 
+
+- Il y a un problème de robustesse du modèle d'OEHKME
+- les mécanismes de transfert ne peuvent pas être considérés avec $\gamma^E$, et **en particulier avec $\gamma^E=0$**
+- Pour que le modèle d'OEMKE fonctionne, il faut par avance qu'il y ait une externalité de Dirty sur l'entrepreneur, ce qui est une très grosse hypothèse.
 
 
 ### The entrepreneur preferences whenever $\gamma^E\in ]\pi_LG(\alpha-1), \pi_HG(\alpha-1)[$
