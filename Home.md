@@ -137,6 +137,14 @@ Notre question : quel est l'optimum dans ce cas là ?
 
 Prenons un contrat sur $Ψ_{LH}$, on veut faire faire $L$ plutôt que dirty, et donc, du point du SR, il y a une externalité de $-\gamma^{SR}(I^*+A)$ auquel il échappe. Et donc, il est prêt à subventionner les pertes de l'investeur financier à hauteur de cette externalité. 
 
+Finalement, on a deux contrats à construire, sur $\Psi_{LH}$
+
+- le contrat DH, qui fait zéro profit pour les financial investor, 
+
+- le contrat CL, qui fait zéro profit pour les SR investors.
+
+Peut-on dire qu'il y aura toujours un contrat parmi ces deux contrats qui sera préféré par l'investissuer. Le contrat préféré sera l'optimum de PARETO
+
 <!--
 
 ##### Does SR investor can finance dirty projects, for instance when they assign to the entrepreneur their reservation utility ?
