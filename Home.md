@@ -57,6 +57,9 @@ Autrement dit, si on repart de l'analyse de OEHKME, il y a un certain seuil en d
 
 ### The entrepreneur preferences whenever $\gamma^E\in ]\pi_LG(\alpha-1), \pi_HG(\alpha-1)[$
 
+La seule frontière qui compte est $\Psi_{LH}$, car $\Psi_{LL}$ et $\Psi_{HH}$ n'existent pas.
+Cf. La remarque au début du file, lorsque $\beta=1$.
+
 We show that the frontier $\Psi_{LH}$ defined by $U(I,R,C,L) = U(I,R,D,H)$ is relevant for the model : below the entrepreneur chooses dirty and high effort, above, the entrepreneur chooses clean and low effort.
 
 - We first show that the space $\{U(C_L) \le U(D_H)\}$ contains the $(I,R)$ space below $\Psi_C$. Indeed, when you considering $(I,R)$ below $\Psi_C$, then, it is always true that
