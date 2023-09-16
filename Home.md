@@ -105,7 +105,7 @@ We start looking at Pareto-optimal allocations. In particular, we focus on effic
 
 
 Let $(I^\*, R^\*)\in\Psi_{LH}$ be the investment-repayment pair such that $R^\* = \dfrac{I^\*}{\pi_H}$.
-We now evaluate whether this allocation turns out to be optimal.
+We now evaluate whether this allocation is optimal.
 
 Observe first that the subsidy that SR investors are willing to pay is $\gamma^{SR}(I^\*+A)$. To guarantee the optimality of $(I^\*, R^\*)$ it should be that 
 
