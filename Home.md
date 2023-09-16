@@ -45,7 +45,7 @@ $U(DH)>U(CH)$ | $U(DH)>U(CH)$ |  $U(DH) < U(CH)$
 
 ### The entrepreneur preferences whenever $\gamma^E\in ]\pi_LG(\alpha-1), \pi_HG(\alpha-1)[$
 
-We show that the frontier $\Psi_{LH}$ defined by $U(I,R,C,L) = U(I,R,D,L)$ is relevant for the model : below the entrepreneur chooses dirty and high effort, above, the entrepreneur chooses clean and low effort.
+We show that the frontier $\Psi_{LH}$ defined by $U(I,R,C,L) = U(I,R,D,H)$ is relevant for the model : below the entrepreneur chooses dirty and high effort, above, the entrepreneur chooses clean and low effort.
 
 - We first show that the space $\{U(C_L) \le U(D_H)\}$ contains the $(I,R)$ space below $\Psi_C$. Indeed, when you considering $(I,R)$ below $\Psi_C$, then, it is always true that
 
