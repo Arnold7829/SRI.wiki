@@ -51,6 +51,7 @@ On peut même rajouter que dans ce cas, lorsque $\gamma^E$ est petit, aucun méc
 - les mécanismes de transfert ne peuvent pas être considérés avec $\gamma^E$, et **en particulier avec $\gamma^E=0$**
 - Pour que le modèle d'OEMKE fonctionne, il faut par avance qu'il y ait une externalité de Dirty sur l'entrepreneur, ce qui est une très grosse hypothèse.
 
+Autrement dit, si on repart de l'analyse de OEHKME, il y a un certain seuil en dessous duquel, il y a intervention possible par transfert pour que l'économie se cale sur CLEAN. On dit nous que cela n'est pas vrai lorsque le paramètre $\gamma^E$ est petit et qu'il y a non observabilité de la technologie. 
 
 ### The entrepreneur preferences whenever $\gamma^E\in ]\pi_LG(\alpha-1), \pi_HG(\alpha-1)[$
 
