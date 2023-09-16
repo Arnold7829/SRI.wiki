@@ -61,13 +61,13 @@ We show that the frontier $\Psi_{LH}$ defined by $U(I,R,C,L) = U(I,R,D,H)$ is re
 
 - We first show that the space $\{U(C_L) \le U(D_H)\}$ contains the $(I,R)$ space below $\Psi_C$. Indeed, when you considering $(I,R)$ below $\Psi_C$, then, it is always true that
 
-$$ U(D_L)< U(C_L)\le u(C_H) < U(D_H)$$
+$$ U(D_L)< U(C_L)\le U(C_H) < U(D_H)$$
 
 the first and third inequality coming from the technology contigencies, and the second one being part of the definition of $\Psi_C$. Then, that implies that $ U(C_L)< U(D_H)$.
 
 - Moreover show that the space $\{U(C_L) \ge U(D_H)\}$ contains the $(I,R)$ space above $\Psi_D$. Indeed, when you considering $(I,R)$ above $\Psi_D$, then, it is always true that
 
-$$ U(C_H)< U(D_H)\le u(C_L) < U(D_L)$$
+$$ U(C_H)< U(D_H)\le U(C_L) < U(D_L)$$
 
 the first and third inequality coming from the technology contigencies, and the second one being part of the definition of $\Psi_D$. Then, that implies that $ U(D_H)< U(C_L)$.
 
