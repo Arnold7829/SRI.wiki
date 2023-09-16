@@ -12,6 +12,8 @@ We start with [JP file 's](https://github.com/Arnold7829/SRI/files/12206702/gree
 
 We show below that in any case, the $(I,R)$ space is divided in two areas. We notice first that  $\psi_{HH}$ and  $\psi_{LL}$ does not exist, from which the statements of the division in two areas follows.
 
+Plus précisément, on montre (dans ce cas $\beta=1$ qui est exactement celui d'OEHKE) que $\psi_{LL}$ does not exist, except in the non generic case $\gamma^E=\pi_L(\alpha-1)G$ et que $\psi_{HH}$ does not exist, except in the non generic case $\gamma^E=\pi_H(\alpha-1)G$.
+
 ### The choice of the technology depends only of the  level of effort ($e\in\{H,L\}$ : the *technology contingency*
 
 Characterization of $\psi_{HH}$
