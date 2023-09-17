@@ -145,6 +145,11 @@ Finalement, on a deux contrats à construire, sur $\Psi_{LH}$
 
 Peut-on dire qu'il y aura toujours un contrat parmi ces deux contrats qui sera préféré par l'investissuer. Le contrat préféré sera l'optimum de PARETO
 
+###### Caractérisation du contrat qui fait zéro profit sur $\Psi_{LH}$
+
+On sait que sur $\Psi_{LH}$, on a l'inégalité
+$$ (\alpha G(I+A) -R) = \dfrac{B+\gamma^E+(\alpha-1) \pi_L}{\Delta\pi} (I+A) $$
+
 <!--
 
 ##### Does SR investor can finance dirty projects, for instance when they assign to the entrepreneur their reservation utility ?
