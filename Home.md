@@ -157,7 +157,7 @@ $(\alpha G(I+A) -R) = \dfrac{B+\gamma^E+(\alpha-1) \pi_L}{\Delta\pi} (I+A)$
 
 On en déduit que pour tout contrat $(I,R)$ sur $\Psi_{LH}$
 
-$A+U(I,R,D,H)=\left(\dfrac{\pi_H(B+(\alpha-1)\pi_L)}{\Delta\pi} - \dfrac{\pi_L\gamma^E}{\Delta\pi}\right)$
+$A+U(I,R,D,H)=\left(\dfrac{\pi_H(B+(\alpha-1)\pi_L)}{\Delta\pi} - \dfrac{\pi_L\gamma^E}{\Delta\pi}\right)(I+A)$
 <!--
 
 ##### Does SR investor can finance dirty projects, for instance when they assign to the entrepreneur their reservation utility ?
