@@ -151,7 +151,7 @@ Peut-on dire qu'il y aura toujours un contrat parmi ces deux contrats qui sera p
 
 
 On sait que sur $\Psi_{LH}$
-, on a l'inégalité
+, on a l'égalité
 
 $(\alpha G(I+A) -R) = \dfrac{B+\gamma^E+(\alpha-1) \pi_L}{\Delta\pi} (I+A)$
 
