@@ -148,7 +148,8 @@ Peut-on dire qu'il y aura toujours un contrat parmi ces deux contrats qui sera p
 ###### Caractérisation du contrat qui fait zéro profit sur $\Psi_{LH}$
 
 On sait que sur $\Psi_{LH}$, on a l'inégalité
-$$ (\alpha G(I+A) -R) = \dfrac{B+\gamma^E+(\alpha-1) \pi_L}{\Delta\pi} (I+A) $$
+
+$ (\alpha G(I+A) -R) = \dfrac{B+\gamma^E+(\alpha-1) \pi_L}{\Delta\pi} (I+A) $
 
 <!--
 
