@@ -147,10 +147,17 @@ Peut-on dire qu'il y aura toujours un contrat parmi ces deux contrats qui sera p
 
 ###### Caractérisation du contrat qui fait zéro profit sur $\Psi_{LH}$
 
-On sait que sur $\Psi_{LH}$, on a l'inégalité
+###### Caractérisation du contrat qui fait zéro profit sur $\Psi_{LH}$ avec le choix DH
 
-$ (\alpha G(I+A) -R) = \dfrac{B+\gamma^E+(\alpha-1) \pi_L}{\Delta\pi} (I+A) $
 
+On sait que sur $\Psi_{LH}$
+, on a l'inégalité
+
+$(\alpha G(I+A) -R) = \dfrac{B+\gamma^E+(\alpha-1) \pi_L}{\Delta\pi} (I+A)$
+
+On en déduit que pour tout contrat $(I,R)$ sur $\Psi_{LH}$
+
+$A+U(I,R,D,H)=\left(\dfrac{\pi_H(B+(\alpha-1)\pi_L)}{\Delta\pi} - \dfrac{\pi_L\gamma^E}{\Delta\pi}\right)$
 <!--
 
 ##### Does SR investor can finance dirty projects, for instance when they assign to the entrepreneur their reservation utility ?
