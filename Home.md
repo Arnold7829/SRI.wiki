@@ -145,7 +145,7 @@ Finalement, on a deux contrats à construire, sur $\Psi_{LH}$
 
 Peut-on dire qu'il y aura toujours un contrat parmi ces deux contrats qui sera préféré par l'investissuer. Le contrat préféré sera l'optimum de PARETO
 
-###### Caractérisation du contrat qui fait zéro profit sur $\Psi_{LH}$
+
 
 ###### Caractérisation du contrat qui fait zéro profit sur $\Psi_{LH}$ avec le choix DH
 
@@ -158,6 +158,21 @@ $(\alpha G(I+A) -R) = \dfrac{B+\gamma^E+(\alpha-1) \pi_L}{\Delta\pi} (I+A)$
 On en déduit que pour tout contrat $(I,R)$ sur $\Psi_{LH}$
 
 $A+U(I,R,D,H)=\left(\dfrac{\pi_H(B+(\alpha-1)\pi_L)}{\Delta\pi} - \dfrac{\pi_L\gamma^E}{\Delta\pi}\right)(I+A)$
+
+
+It turns out that when $V(I,R,D,H)=0$, i.e. $R=\dfrac{1}{\pi_H}$, then first, 
+
+$(I+A)=\frac{1/\pi_H}{\frac{1}{\pi_H}-f}A$ where $f$ is the slope of $\Psi_{LH}$, 
+
+and then : 
+
+$A+U(I,R,D,H) = =\left(\dfrac{\pi_H(B+(\alpha-1)\pi_L)}{\Delta\pi} - \dfrac{\pi_L\gamma^E}{\Delta\pi}\right)\frac{1/\pi_H}{\frac{1}{\pi_H}-f}A$
+
+
+
+
+
+
 <!--
 
 ##### Does SR investor can finance dirty projects, for instance when they assign to the entrepreneur their reservation utility ?
